@@ -1,0 +1,16 @@
+{
+  "vectors": [
+    {"id": "a", "vec": [1.0, 0.0, 0.0], "meta": {"label": "red"}},
+    {"id": "b", "vec": [0.9, 0.1, 0.0], "meta": {"label": "red"}},
+    {"id": "c", "vec": [0.0, 1.0, 0.0], "meta": {"label": "green"}},
+    {"id": "d", "vec": [0.0, 0.9, 0.1], "meta": {"label": "green"}},
+    {"id": "e", "vec": [0.0, 0.0, 1.0], "meta": {"label": "blue"}},
+    {"id": "f", "vec": [0.1, 0.0, 0.9], "meta": {"label": "blue"}}
+  ],
+  "queries": [
+    {"id": "q1", "vec": [0.95, 0.05, 0.0], "expect": ["a", "b"]},
+    {"id": "q2", "vec": [0.0, 0.95, 0.05], "expect": ["c", "d"]},
+    {"id": "q3", "vec": [0.05, 0.0, 0.95], "expect": ["e", "f"]}
+  ],
+  "k": 2
+}
